@@ -75,7 +75,7 @@ class TaskTracker:
 
 
 def main():
-    task_id_HELP = "task_id of the task"
+    TASK_ID_HELP = "task_id of the task"
     DESCRIPTION_HELP = "Description of the task"
 
     parser = ArgumentParser(prog="Task-Tracker")
@@ -85,17 +85,17 @@ def main():
     add_parser.add_argument("description", help= DESCRIPTION_HELP)
 
     update_parser = subparsers.add_parser("update", help="Update a task")
-    update_parser.add_argument("task_id", type= int, help= task_id_HELP)
+    update_parser.add_argument("task_id", type= int, help= TASK_ID_HELP)
     update_parser.add_argument("description", help= DESCRIPTION_HELP)
 
     delete_parser = subparsers.add_parser("delete", help="Delete a task")
-    delete_parser.add_argument("task_id", type=int, help= task_id_HELP)
+    delete_parser.add_argument("task_id", type=int, help= TASK_ID_HELP)
 
     mark_progress_parser = subparsers.add_parser("mark-in-progress", help="Mark a task as in progress")
-    mark_progress_parser.add_argument("task_id", type=int, help = task_id_HELP)
+    mark_progress_parser.add_argument("task_id", type=int, help = TASK_ID_HELP)
 
     mark_done_parser = subparsers.add_parser("mark-done", help="Mark a task as done")
-    mark_done_parser.add_argument("task_id", type=int, help=task_id_HELP)
+    mark_done_parser.add_argument("task_id", type=int, help=TASK_ID_HELP)
 
     list_parser = subparsers.add_parser("list", help ="List all/specifc the tasks")
 
