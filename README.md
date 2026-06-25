@@ -39,7 +39,7 @@ task-cli list in-progress
 ```bash
 task-cli list
 
-Id  Description    Status    CreatedAt                UpdatedAt                
--------------------------------------------------------------------------
-1   Buy Groceries  todo      2026-06-23 13:35:00      2026-06-23 13:35:00
+Id    Description          Status     CreatedAt                 UpdatedAt                
+-----------------------------------------------------------------------------------
+1     Buy  Groceries       todo       2026-06-25 13:05:46       2026-06-25 13:05:46
 ```
